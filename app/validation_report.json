@@ -1,0 +1,63 @@
+{
+  "status": "Failed",
+  "executed": true,
+  "generatedAt": "2026-06-28T19:16:49.812Z",
+  "stages": [
+    {
+      "stage": "task-analysis",
+      "status": "ok",
+      "ms": 3
+    },
+    {
+      "stage": "research",
+      "status": "ok",
+      "ms": 1059
+    },
+    {
+      "stage": "environment-analysis",
+      "status": "ok",
+      "ms": 648
+    },
+    {
+      "stage": "capability-analysis",
+      "status": "ok",
+      "ms": 1
+    },
+    {
+      "stage": "model-selection",
+      "status": "ok",
+      "ms": 1
+    },
+    {
+      "stage": "mcp-discovery",
+      "status": "ok",
+      "ms": 1
+    },
+    {
+      "stage": "blueprint-generation",
+      "status": "ok",
+      "ms": 2
+    },
+    {
+      "stage": "engineering-documents",
+      "status": "ok",
+      "ms": 27
+    },
+    {
+      "stage": "agent-selection",
+      "status": "ok",
+      "ms": 89
+    },
+    {
+      "stage": "engineering",
+      "status": "ok",
+      "ms": 20
+    },
+    {
+      "stage": "loop-engineering",
+      "status": "failed",
+      "ms": 1762723,
+      "error": "loop did not converge: retry limit (5) reached without convergence"
+    }
+  ]
+}

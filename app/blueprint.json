@@ -1,0 +1,181 @@
+{
+  "blueprintVersion": "1.0",
+  "name": "3d-galaxy",
+  "description": "<a 3d galaxy>",
+  "kind": "web-app",
+  "complexity": "medium",
+  "architecture": "TypeScript Vite + React 19 unknown. Quality targets: high design bar.",
+  "stack": {
+    "language": "TypeScript",
+    "runtime": "Node.js",
+    "framework": "Vite + React 19",
+    "ui": "React 19",
+    "styling": "CSS",
+    "testing": "Vitest",
+    "extras": [
+      "three.js / @react-three/fiber / drei"
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "react",
+      "version": "^19.0.0",
+      "purpose": "UI library"
+    },
+    {
+      "name": "react-dom",
+      "version": "^19.0.0",
+      "purpose": "React DOM renderer"
+    },
+    {
+      "name": "vite",
+      "version": "^6.0.0",
+      "dev": true,
+      "purpose": "Build tool + dev server"
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "version": "^4.3.0",
+      "dev": true,
+      "purpose": "React fast refresh + JSX"
+    },
+    {
+      "name": "typescript",
+      "version": "^5.7.0",
+      "dev": true,
+      "purpose": "Type safety"
+    },
+    {
+      "name": "@types/react",
+      "version": "^19.0.0",
+      "dev": true,
+      "purpose": "React types"
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "^19.0.0",
+      "dev": true,
+      "purpose": "React DOM types"
+    },
+    {
+      "name": "three",
+      "version": "^0.171.0",
+      "purpose": "3D rendering"
+    },
+    {
+      "name": "@react-three/fiber",
+      "version": "^9.1.0",
+      "purpose": "React 19 renderer for three.js"
+    },
+    {
+      "name": "@react-three/drei",
+      "version": "^10.0.0",
+      "purpose": "R3F v9 helpers (cameras, loaders, controls)"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "kind": "page",
+      "purpose": "Single-page app entry"
+    }
+  ],
+  "api": [],
+  "database": {
+    "engine": "none",
+    "access": "none",
+    "entities": []
+  },
+  "runCommands": {
+    "install": "npm install --no-audit --no-fund --legacy-peer-deps",
+    "dev": "npm run dev",
+    "build": "npm run build",
+    "start": "npm run preview",
+    "test": "npm run test"
+  },
+  "packageScripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "files": [
+    {
+      "path": "package.json",
+      "purpose": "Manifest with vite scripts (dev/build/preview) + deps"
+    },
+    {
+      "path": "tsconfig.json",
+      "purpose": "TypeScript config for a Vite React app (bundler resolution, jsx react-jsx, allow importing .tsx)"
+    },
+    {
+      "path": "vite.config.ts",
+      "purpose": "Vite config registering @vitejs/plugin-react"
+    },
+    {
+      "path": "index.html",
+      "purpose": "HTML entry with <div id=\"root\"></div> and a module script importing /src/main.tsx"
+    },
+    {
+      "path": "src/index.css",
+      "purpose": "Global styles (reset, body background, layout)"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "purpose": "Top navigation bar component (~80 lines), renders a <nav>. Exports default Navbar."
+    },
+    {
+      "path": "src/components/Hero.tsx",
+      "purpose": "Hero section component (~120 lines) with a prominent <h1>. Exports default Hero."
+    },
+    {
+      "path": "src/components/Features.tsx",
+      "purpose": "Features section component (~110 lines). Exports default Features."
+    },
+    {
+      "path": "src/components/Pricing.tsx",
+      "purpose": "Pricing section component (~110 lines) with plan cards. Exports default Pricing."
+    },
+    {
+      "path": "src/components/FAQ.tsx",
+      "purpose": "FAQ section component (~100 lines) with question/answer items. Exports default FAQ."
+    },
+    {
+      "path": "src/components/Footer.tsx",
+      "purpose": "Footer component (~70 lines), renders a <footer>. Exports default Footer."
+    },
+    {
+      "path": "src/components/Scene.tsx",
+      "purpose": "React-three-fiber <Canvas> scene (~180 lines): galaxy/planets via @react-three/drei, OrbitControls, lighting. Exports default Scene. MUST render a visible <canvas>."
+    },
+    {
+      "path": "src/components/Particles.tsx",
+      "purpose": "Particle-field effect component (~150 lines) using points in r3f. Exports default Particles."
+    },
+    {
+      "path": "src/App.tsx",
+      "purpose": "Root component. Import and compose the section components (Navbar, Hero, Features, Pricing, FAQ, Footer, Scene, Particles). Each must be rendered so the page is NOT blank. Exports default App.",
+      "dependsOn": [
+        "src/components/Navbar.tsx",
+        "src/components/Hero.tsx",
+        "src/components/Features.tsx",
+        "src/components/Pricing.tsx",
+        "src/components/FAQ.tsx",
+        "src/components/Footer.tsx",
+        "src/components/Scene.tsx",
+        "src/components/Particles.tsx"
+      ]
+    },
+    {
+      "path": "src/main.tsx",
+      "purpose": "React entry: createRoot(document.getElementById('root')!).render(<App/>). Imports ./index.css.",
+      "dependsOn": [
+        "src/App.tsx"
+      ]
+    }
+  ],
+  "constraints": [],
+  "qualities": [
+    "high design bar"
+  ],
+  "createdAt": 1782898612896
+}

@@ -1,0 +1,35 @@
+{
+  "name": "ai_code",
+  "version": "0.1.0",
+  "description": "AI_CODE — Autonomous Software Engineering Platform. Transforms a user idea into a verified, production-ready application.",
+  "type": "module",
+  "bin": {
+    "aicode": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test --import tsx ./test/**/*.test.ts",
+    "aicode": "tsx src/cli.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "autonomous",
+    "software-engineering",
+    "code-generation",
+    "agents",
+    "mcp"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "playwright": "^1.61.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

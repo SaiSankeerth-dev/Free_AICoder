@@ -1,0 +1,11 @@
+{
+  "category": "runtime",
+  "proposals": [],
+  "plan": {
+    "steps": [],
+    "files": []
+  },
+  "filesChanged": [
+    "src/components/Hero.tsx"
+  ]
+}

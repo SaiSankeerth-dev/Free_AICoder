@@ -1,0 +1,21 @@
+{
+  "category": "runtime",
+  "proposals": [
+    {
+      "agent": "Frontend Agent",
+      "role": "frontend",
+      "category": "runtime",
+      "rootCause": "unspecified",
+      "filesAffected": [],
+      "proposedFix": "",
+      "confidence": 0.5
+    }
+  ],
+  "plan": {
+    "steps": [],
+    "files": []
+  },
+  "filesChanged": [
+    "src/components/Hero.tsx"
+  ]
+}

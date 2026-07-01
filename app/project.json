@@ -1,0 +1,15 @@
+{
+  "name": "app",
+  "folder": "app",
+  "location": "C:\\AI_Coder\\AIcoder\\app",
+  "prompt": "<a 3d galaxy>",
+  "keywords": [
+    "3d",
+    "galaxy"
+  ],
+  "type": "pending",
+  "techStack": "pending",
+  "createdAt": "2026-07-01T09:36:50.437Z",
+  "lastModified": "2026-07-01T09:36:50.437Z",
+  "status": "Building"
+}
