@@ -2,6 +2,8 @@
 
 # Free AICoder
 
+![License](https://img.shields.io/github/license/SaiSankeerth-dev/Free_AICoder) ![Language](https://img.shields.io/github/languages/top/SaiSankeerth-dev/Free_AICoder) ![Free](https://img.shields.io/badge/cost-100%25%20free-brightgreen)
+
 **An autonomous software-engineering platform that turns a one-line idea into a real, verified, running application — using 100% free AI tools.**
 
 No paid API key required. Runs on local Ollama models and free cloud coding agents, with a self-repairing build loop that keeps iterating until the app actually builds, runs, and matches what you asked for.
